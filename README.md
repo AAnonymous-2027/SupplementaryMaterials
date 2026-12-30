@@ -1,4 +1,4 @@
-# SupplementaryMaterials
+# Supplementary Materials
 This repository contains the supplementary materials accompanying our systematic review on artificial intelligence for autism spectrum disorder (ASD).
 
 ## Contents
